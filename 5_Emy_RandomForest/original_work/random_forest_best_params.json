@@ -1,0 +1,6 @@
+{
+  "rf__class_weight": "balanced",
+  "rf__max_depth": 40,
+  "rf__min_samples_leaf": 2,
+  "rf__n_estimators": 200
+}
