@@ -1,2 +1,0 @@
-Model,Criterion,Max Depth,Min Samples Split,Min Samples Leaf,Training Accuracy,Testing Accuracy,Weighted F1 Score
-Decision Tree - Best GridSearch,gini,8,5,1,0.5384486793714477,0.593066902185913,0.635945569061689
